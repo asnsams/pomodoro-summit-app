@@ -1,6 +1,6 @@
 # Summit Pomodoro
 
-A simple Pomodoro timer for focused work sessions.
+A simple Pomodoro timer for focused work sessions (made mostly using Claude). 
 
 ## Live App
 
